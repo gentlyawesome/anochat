@@ -14,8 +14,11 @@ if linkage != nil
   use_frameworks! :linkage => linkage.to_sym
 end
 
-target 'AnoChatTemp' do
+target 'AnoChat' do
   config = use_native_modules!
+  
+  # Enable modular headers for Firebase compatibility
+  use_modular_headers!
 
   use_react_native!(
     :path => config[:reactNativePath],

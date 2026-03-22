@@ -41,6 +41,18 @@ node_modules/
 npm-debug.log
 yarn-error.log
 
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Firebase Configuration Files - SENSITIVE
+# These contain API keys, project IDs, and database URLs
+# Keep .env.example in git, but never commit actual Firebase configs
+ios/GoogleService-Info.plist
+ios/AnoChat/GoogleService-Info.plist
+android/app/google-services.json
+
 # fastlane
 #
 # It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the
@@ -73,3 +85,4 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+memory-bank
